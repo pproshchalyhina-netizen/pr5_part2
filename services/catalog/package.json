@@ -1,0 +1,9 @@
+{
+  "name": "svc",
+  "version": "1.0.0",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4",
+    "node-fetch": "^2"
+  }
+}

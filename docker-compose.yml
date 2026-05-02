@@ -1,0 +1,16 @@
+version: "3"
+services:
+  catalog:
+    build: ./services/catalog
+    ports:
+      - "3001:3001"
+  orders:
+    build: ./services/orders
+    ports:
+      - "3002:3002"
+  gateway:
+    image: nginx:latest
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
